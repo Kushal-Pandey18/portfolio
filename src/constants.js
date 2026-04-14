@@ -140,7 +140,7 @@ export const SkillsInfo = [
       img: glaLogo,
       school: "Pranveer Singh Institute of Technology, Kanpur",
       date: "Dec 2022 - May 2026",
-      grade: "8.06 CGPA",
+      grade: "8.20 CGPA",
       desc: "I have completed my Bachelor's degree (B.Tech) in Computer Science and Engineering (Data Science) from PSIT, KAnpur. During my time at PSIT, I gained a strong foundation in programming, software development, and computer science principles. I have studied courses such as Data Structures, Algorithms, Object-Oriented Programming, Database Management Systems, Data Sceince, Web Development, and Software Engineering. I actively participated in various workshops and technical events, which enhanced my skills and knowledge. My experience at PSIT has been instrumental in shaping my technical abilities and professional growth.",
       degree: "Bachelor of Computer Science and Engineering - B.Tech",
     },
